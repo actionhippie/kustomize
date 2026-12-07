@@ -4,7 +4,7 @@ FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25d
 ENV KUSTOMIZE_VERSION=5.8.3
 
 # renovate: datasource=github-releases depName=helm/helm
-ENV HELM_VERSION=4.3.2
+ENV HELM_VERSION=4.3.3
 
 # renovate: datasource=github-releases depName=viaduct-ai/kustomize-sops
 ENV KSOPS_VERSION=4.5.1
@@ -35,7 +35,7 @@ RUN apk add --no-cache curl
 ENV KUSTOMIZE_VERSION=5.8.3
 
 # renovate: datasource=github-releases depName=helm/helm
-ENV HELM_VERSION=4.3.2
+ENV HELM_VERSION=4.3.3
 
 # renovate: datasource=github-releases depName=viaduct-ai/kustomize-sops
 ENV KSOPS_VERSION=4.5.1
